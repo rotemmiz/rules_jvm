@@ -7,8 +7,8 @@ on:
 
 env:
   MAIN_SHA: e527135a50186d79b5bc368567fd35d1107c9f83
-  ALLOC_SHA: cfcee6d289af23692a2a5c4c08069a1a9f3d2fda
-  PREFETCH_SHA: 5f4d86568b429ad807f2216fd6730b54cad41e25
+  ALLOC_SHA: 02f599d357cdebea3a30f714135b53d99a955a14
+  PREFETCH_SHA: bdc918e13efb9a041a2db6e14481ff9fac539118
   ROUNDS: "10"
 
 jobs:
@@ -41,7 +41,7 @@ jobs:
         working-directory: src
         run: |
           git config user.name bench && git config user.email bench@example.invalid
-          git fetch origin resolve-fewer-allocations javaparser-prefetch
+          git fetch origin gazelle-java-class-name-allocs gazelle-java-parse-prefetch
           mkdir -p ../bin
           build() {
             git checkout -q --detach "$2"
